@@ -18,6 +18,10 @@ concurrency:
 
 jobs:
   build:
+    # This repository is a template. Repositories created from it inherit this workflow,
+    # and it would fail there until Pages is enabled, so it only runs for the demo itself.
+    # Remove the condition to deploy your own copy to GitHub Pages.
+    if: github.repository == 'suren-atoyan/react-pwa'
     runs-on: ubuntu-latest
     permissions:
       contents: read
