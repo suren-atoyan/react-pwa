@@ -16,7 +16,7 @@ function App() {
     <Fragment>
       <CssBaseline />
       <HotKeys />
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Header />
         <Sidebar />
         <Pages />
