@@ -3,7 +3,7 @@
 [![Analyses](https://github.com/suren-atoyan/react-pwa/actions/workflows/analyses.yml/badge.svg)](https://github.com/suren-atoyan/react-pwa/actions/workflows/analyses.yml)
 [![E2E Tests](https://github.com/suren-atoyan/react-pwa/actions/workflows/tests:e2e.yml/badge.svg)](https://github.com/suren-atoyan/react-pwa/actions/workflows/tests:e2e.yml)
 
-<a href="http://react-pwa.surenatoyan.com/" target="_blank" rel="noreferrer">
+<a href="https://suren-atoyan.github.io/react-pwa/" target="_blank" rel="noreferrer">
  <img src="./public/cover.png" title="React-PWA Starter Kit" alt="React-PWA cover image">
 </a>
 
@@ -231,7 +231,7 @@ Prettier enforces consistent style across all contributors, reducing discussions
 
 ## 🔗 Demo
 
-Check out the [live demo](https://react-pwa.surenatoyan.com/)
+Check out the [live demo](https://suren-atoyan.github.io/react-pwa/)
 
 <div>
  <img src="./public/demo-dark.png" width="280" alt="Dark theme demo"> 
